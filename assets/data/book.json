@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Kürk Mantolu Madonna",
+    "author": "Sabahattin Ali",
+    "category": "Roman",
+    "description": "Raif Efendi'nin dokunaklı aşk hikâyesi.",
+    "imageAsset": "assets/images/book1.png",
+    "price": 85.00
+  },
+  {
+    "id": 2,
+    "title": "Suç ve Ceza",
+    "author": "Fyodor Dostoyevski",
+    "category": "Klasik",
+    "description": "Raskolnikov'un vicdanı ve suç üzerine hikâyesi.",
+    "imageAsset": "assets/images/book2.png",
+    "price": 120.00
+  },
+  {
+    "id": 3,
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "Distopya",
+    "description": "Baskıcı bir rejim altında geçen distopik roman.",
+    "imageAsset": "assets/images/book3.png",
+    "price": 95.00
+  },
+  {
+    "id": 4,
+    "title": "Şeker Portakalı",
+    "author": "Jose Mauro de Vasconcelos",
+    "category": "Roman",
+    "description": "Küçük Zeze'nin hayatını anlatan duygusal bir roman.",
+    "imageAsset": "assets/images/book4.png",
+    "price": 75.00
+  },
+  {
+    "id": 5,
+    "title": "Simyacı",
+    "author": "Paulo Coelho",
+    "category": "Roman",
+    "description": "Kendi hayallerinin peşinden giden bir çobanın yolculuğu.",
+    "imageAsset": "assets/images/book1.png",
+    "price": 90.00
+  }
+]
